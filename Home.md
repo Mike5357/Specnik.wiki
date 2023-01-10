@@ -1,1 +1,3 @@
-Welcome to the Specnik wiki!
+Welcome to the Specnik Wiki!
+
+Please use the sidebar categories to the right for further information.
