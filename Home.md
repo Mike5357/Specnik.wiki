@@ -9,4 +9,4 @@ Specnik can:
     * Includes built-in placeholders for automatically populating Pokemon info (type, species, palette, form)
 * Blacklist words or phrases from being used in Pokemon nicknames with regex support
  
-## **Please use the sidebar categories to the right for more information.**
+> **Please use the sidebar categories to the right for more information.**
