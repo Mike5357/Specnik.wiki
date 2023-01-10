@@ -1,3 +1,8 @@
+While the default config doesn't generate with any comments, the one attached below is loaded with them!
+Please read below for more information on all of the config options.
+
+Need extra assistance? Join [Neo's Dev Hub on Discord](https://discord.gg/fQXCccxMrD) for access to the support channel.
+
 # config.yml
 ```yaml
 notify-modified: true # Notify the player when their pokemons name has been modified.
