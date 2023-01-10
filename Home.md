@@ -10,3 +10,5 @@ Specnik can:
 * Blacklist words or phrases from being used in Pokemon nicknames with regex support
  
 > **Please use the sidebar categories to the right for more information.**
+
+Need extra assistance? Join [Neo's Dev Hub on Discord](https://discord.gg/fQXCccxMrD) for access to the support channel.
