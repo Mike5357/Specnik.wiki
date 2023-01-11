@@ -1,6 +1,6 @@
 The following placeholders will work in any `name` under the `force-nicknames` section of the config:
 
-> Any placeholders that would return a "default" value (ie "none" or "base" pallets or forms) are automatically filtered to return nothing. In these cases, the plugin will also remove a single whitespace after the placeholder.
+> Any placeholders that would return a "default" value (ie "none" or "base" pallets or forms) are automatically filtered to return nothing. In these cases, the plugin will also remove a single whitespace after the placeholder if one exists.
 
 > Ex. `name: '%palette% %form% %species%'` on a default palette and default form Abomasnow will result in just "Abomasnow" if the palette and form are both default.
 
