@@ -1,6 +1,8 @@
 While the default config doesn't generate with any comments, the one attached below is loaded with them!
 Please read below for more information on all of the config options.
 
+After making any changes, **/specnik reload** can be used to reload your config file without needing to reboot your server.
+
 # config.yml
 ```yaml
 notify-modified: true # Notify the player when their pokemons name has been modified.
