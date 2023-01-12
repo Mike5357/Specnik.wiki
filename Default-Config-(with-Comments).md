@@ -6,7 +6,7 @@ After making any changes, **/specnik reload** can be used to reload your config 
 # config.yml
 ```yaml
 notify-modified: true # Notify the player when their pokemons name has been modified.
-debug: false # Send a message to the pokemons owner any time one of the above events is fired.
+debug: false # Send a message to the pokemons owner any time a relevant event is fired.
 # Nickname Blacklist uses regex to filter out words or phrases.
 # If you don't know how to use regex, you can just include simple strings in this list.
 # Regex tip: If you want a string to be case-insensitive (ignore caps), simply add (?i) before the word.
