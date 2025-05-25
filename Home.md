@@ -11,6 +11,4 @@ Specnik can:
  
 > **Please use the sidebar categories to the right for more information.**
 
-Need extra assistance? Join [Neo's Dev Hub on Discord](https://discord.gg/fQXCccxMrD) for access to the support channel.
-
 ![A simplistic cyan-colored satellite icon with white text on its main body spelling out the word "Specnik".](https://i.imgur.com/AO3Lmwg.png)
